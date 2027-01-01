@@ -388,7 +388,7 @@ personal-finance-intelligence/
 Clone the repository:
 
 ```bash
-git clone https://github.com/abhiminav/personal-finance-intelligence.git
+git clone https://github.com/AmitKhurana47/Khata_management.git
 cd personal-finance-intelligence
 ```
 
