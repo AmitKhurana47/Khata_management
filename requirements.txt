@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+numpy
+rapidfuzz
+scikit-learn
+pdfplumber
+reportlab==5.0.1
+pytest
